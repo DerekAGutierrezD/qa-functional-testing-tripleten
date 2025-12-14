@@ -91,7 +91,7 @@ Las incidencias detectadas durante la ejecución de las pruebas fueron reportada
 
 * Jira
 
-*Postman
+* Postman
 
 * Excel
 
